@@ -1,0 +1,7 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+__pycache__/
+*.pyc
+v2/build/
+v2/dist/
+v2/Output/
+v2/msix/out/
